@@ -1,0 +1,12 @@
+[Service]
+ExecStartPre=+/usr/bin/app-migrate
+ExecStart=/usr/bin/app
+User=app
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/
+CapabilityBoundingSet=
+SystemCallFilter=@system-service
+ProtectKernelLogs=yes
