@@ -71,3 +71,9 @@ Read this with care. The edits were chosen to exercise this tool, and some of th
 - New units are not reported, because they have no baseline.
 
 References: [docs/RESEARCH.md](docs/RESEARCH.md). License: MIT.
+
+## Tests
+
+```bash
+python -m unittest discover -s tests
+```
